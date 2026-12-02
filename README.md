@@ -1,0 +1,19 @@
+# nwPlus status
+
+Public availability history for nwPlus services, powered by [Upptime](https://github.com/upptime/upptime). This repository is temporarily owned by `jasperjjhe`; the intended home is `nwplus/status`.
+
+## Current state
+
+GitHub Actions is disabled. GitHub Pages and the custom domain are not activated. The configured targets are the nwHacks website and hacker portal. No imported demo history is included. Grafana handles private Slack alerts; this repository has no Slack credentials and must not send duplicate alerts.
+
+Configuration lives in `.upptimerc.yml` (JSON is valid YAML). Until custom-domain activation, the planned Pages path is `/status`. A successful HTTP check proves reachability, not portal sign-in or application functionality.
+
+## Activation
+
+Review all imported workflows and their action implementations, pin actions to reviewed commit SHAs, and audit runtime dependencies before enabling Actions. Review the setup and template-update workflows especially: automatic regeneration can overwrite workflow hardening. Confirm free usage, token permissions, incident issue creation and Pages deployment, then verify the generated site before changing DNS. No activation is implied by repository creation.
+
+Upstream snapshot: `upptime/upptime@c1e8c45b3559ad332a16ecf1789e67bd811e9d3e` (2026-11-23). Imported workflows are inactive and have not passed an execution audit.
+
+## Transfer to nwPlus
+
+See [TRANSFER.md](TRANSFER.md). Configuration uses the real current owner; future organization settings stay in that checklist until the transfer succeeds.

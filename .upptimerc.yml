@@ -1,0 +1,33 @@
+{
+    "owner":  "jasperjjhe",
+    "repo":  "status",
+    "user-agent":  "jasperjjhe",
+    "sites":  [
+                  {
+                      "name":  "Hackathon website",
+                      "url":  "https://nwhacks.io",
+                      "expectedStatusCodes":  [
+                                                  200
+                                              ]
+                  },
+                  {
+                      "name":  "Hacker portal",
+                      "url":  "https://portal.nwplus.io",
+                      "expectedStatusCodes":  [
+                                                  200
+                                              ]
+                  }
+              ],
+    "status-website":  {
+                           "name":  "nwPlus status",
+                           "baseUrl":  "/status",
+                           "introTitle":  "nwPlus service status",
+                           "introMessage":  "Availability history for nwPlus services. Checks run periodically; this page does not verify sign-in or application workflows."
+                       },
+    "secrets":  [
+
+                ],
+    "workflowSchedule":  {
+                             "uptime":  "*/5 * * * *"
+                         }
+}
